@@ -1,0 +1,8 @@
+1. Создай в папке проекта файл README.md и напиши там 3–4 строки: название проекта, цель.
+2. Выполни git init (если ещё не сделано).
+3. Настрой имя и email:
+   - git config --global user.name "ТвоеИмя"
+   - git config --global user.email "твой@email.com"
+4. Добавь README.md в индекс: git add README.md.
+5. Сделай первый коммит: git commit -m "feat: добавлен README.md".
+6. Посмотри историю: git log --oneline. Убедись, что коммит виден.
