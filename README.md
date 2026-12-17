@@ -17,3 +17,4 @@
    git clone https://github.com/AlenaKoshel86/git-practice.git
    cd git-practice
    ```
+2. git status
