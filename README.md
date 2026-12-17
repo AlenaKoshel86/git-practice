@@ -18,3 +18,4 @@
    cd git-practice
    ```
 2. git status
+3. Добавь в проект файл tasks.txt
